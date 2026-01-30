@@ -1,16 +1,20 @@
-## Hi there 👋
+## 👋 Hi, I'm Muhammad Haseeb
+🎓 Data Science Student  
+📊 Passionate about Data Cleaning, EDA & Insights using Python  
 
-<!--
-**muhammad-haseeb-dev/muhammad-haseeb-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔧 Skills
+- Python (Pandas, NumPy)
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization
 
-Here are some ideas to get you started:
+### 📚 Libraries
+Pandas | NumPy | Matplotlib | Seaborn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 Current Focus
+- Improving EDA storytelling
+- Feature engineering
+- Real-world datasets
+
+### 🔗 Connect with me
+- LinkedIn: www.linkedin.com/in/muhammad-haseeb-b2559b392
